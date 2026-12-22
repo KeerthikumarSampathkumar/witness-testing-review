@@ -1,0 +1,30 @@
+# Independent review wanted: 10 small cases (about 2 to 3 hours, no software needed)
+
+I am an independent researcher. I published a report on a small testing method and an evidence kit:
+
+- Report: https://doi.org/10.5281/zenodo.25519571
+- Evidence kit: https://doi.org/10.5281/zenodo.25518215
+
+The method ran on 59 real, already-fixed bugs. **I and an AI assistant (Claude, Anthropic) selected, rewrote and checked every one of those cases. No independent person has checked them.** That is the main weakness of the report, and it is the thing I am asking you to fix.
+
+## What I am asking
+
+Review 10 randomly chosen cases (the draw is explained in `SAMPLING.md`). For each, read the real fix, read my short rewrite of its logic, and answer four plain questions. You do not run anything, and you are not asked to endorse the report. Disagreement is welcome, and "partly" and "no" answers are the useful ones.
+
+## What you need
+
+Basic ability to read Python and one of JavaScript, TypeScript, PHP, Go or Java. About 15 minutes per case. You can do fewer than 10; just say how many.
+
+## How
+
+1. Read `HOW_TO_REVIEW.md`.
+2. Go through `REVIEW_PACK.md`.
+3. Return `ANSWER_SHEET.md` by opening an issue on this repository.
+
+## What you get
+
+Your answers are published as received, including disagreements. If you agree, you are credited by name or handle in a published addendum (a new version of the report and kit on Zenodo). I will not edit your answers.
+
+## What I commit to
+
+I will report the agreement rate honestly, including when it is low, and I will correct or withdraw any case you show to be wrong.

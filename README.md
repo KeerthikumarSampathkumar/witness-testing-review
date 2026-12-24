@@ -1,6 +1,6 @@
 # Independent review wanted: 10 small cases (about 2 to 3 hours, no software needed)
 
-I am an independent researcher. I published a report on a small testing method and an evidence kit:
+I am an independent researcher. A short write-up of the whole programme is at https://doi.org/10.5281/zenodo.25602981. I also published a report on a small testing method and an evidence kit:
 
 - Report (all versions, resolves to the latest, version 2): https://doi.org/10.5281/zenodo.25519571
 - Evidence kit (all versions, resolves to the latest, version 22): https://doi.org/10.5281/zenodo.25518214

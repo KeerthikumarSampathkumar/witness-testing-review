@@ -1,0 +1,12 @@
+{
+ "screened": 5000,
+ "fetched": 4999,
+ "not_found_404": 1,
+ "failed": 0,
+ "candidates": 37,
+ "by_lib": {
+  "aiocache": 2,
+  "cachetools": 35,
+  "flask-caching": 1
+ }
+}

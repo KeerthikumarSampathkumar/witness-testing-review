@@ -1,0 +1,38 @@
+rank,package,version,status,reason
+294,litellm,1.115.0,already_examined,in the first test exclusion list
+315,langsmith,0.18.3,no_pattern,declares a listed cache library but no listed decorator in non-test source
+327,py-key-value-aio,0.5.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+505,confluent-kafka,2.16.2,no_pattern,declares a listed cache library but no listed decorator in non-test source
+676,mlflow-skinny,3.19.0,already_examined (same project),"same function as mlflow, the project examined in the first test; skipped as already_examined by project"
+778,pyiceberg,0.12.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+871,mlflow-tracing,3.19.0,default_key,listed decorator without a custom key argument
+924,tox,4.71.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+1178,snowflake-snowpark-python,1.60.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+1201,acryl-datahub,1.9.0.7,rejected_rule3,"is_profiling_enabled(operation_config) with key id(operation_config): rules 1, 2, 4 met. No tests in the sdist; no tag v1.9.0.7 in the public repository (only v1.9.0), so no test suite at the release. Not run"
+1351,prefect,3.9.9,no_pattern,declares a listed cache library but no listed decorator in non-test source
+1534,python-telegram-bot,22.8,no_pattern,declares a listed cache library but no listed decorator in non-test source
+1607,dspy,3.5.1,already_examined,in the first test exclusion list
+1741,premailer,3.10.0,default_key,listed decorator without a custom key argument
+1753,checkov,3.4.16,default_key,listed decorator without a custom key argument
+1889,schedula,1.6.15,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2174,apache-airflow-providers-fab,3.12.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2259,openhands-tools,1.73.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2296,apache-beam,2.79.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2344,pymilvus,3.0.7,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2410,vllm,0.35.0,rejected_rule2,"target get_fusers(module: nn.Module): argument is a model module, not a request/user/tenant/account/session/config/context argument; key uses type and child names"
+2616,aws-opentelemetry-distro,0.24.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2716,apache-airflow-core,3.4.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+2783,crewai,1.15.54,default_key,listed decorator without a custom key argument
+2969,prefect-cloud,0.2.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+3142,zenpy,2.0.57,no_pattern,declares a listed cache library but no listed decorator in non-test source
+3164,mcp-atlassian,0.24.11,no_pattern,declares a listed cache library but no listed decorator in non-test source
+3313,skypilot,0.15.0,default_key,listed decorator without a custom key argument
+3647,asyncache,0.3.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+3657,kr8s,0.20.15,default_key,listed decorator without a custom key argument
+3782,pymc,6.5.1,no_pattern,declares a listed cache library but no listed decorator in non-test source
+3936,mistral-vibe,3.2.9,no_pattern,declares a listed cache library but no listed decorator in non-test source
+4183,crawlee,1.11.9,no_pattern,declares a listed cache library but no listed decorator in non-test source
+4826,matrix-nio,0.26.0,no_pattern,declares a listed cache library but no listed decorator in non-test source
+4843,airbyte-cdk,7.53.0,qualified,key leaves out timeout; function takes username/password; release 2026-12-21; tests at tag v7.53.0 (commit e47853c6); MIT
+4900,pyjwt-key-fetcher,0.8.0,rejected_rule2_rule4,"decorated method takes only self (a Provider instance), key uses self.uuid; newest release 2024-08-07, before 2025-01-01"
+4942,cachetools-async,0.0.5,no_pattern,declares a listed cache library but no listed decorator in non-test source

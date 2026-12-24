@@ -1,0 +1,21 @@
+diff --git a/airbyte_cdk/sources/declarative/auth/token.py b/airbyte_cdk/sources/declarative/auth/token.py
+index 299e5cf..73f40d4 100644
+--- a/airbyte_cdk/sources/declarative/auth/token.py
++++ b/airbyte_cdk/sources/declarative/auth/token.py
+@@ -10,6 +10,7 @@ from typing import Any, Mapping, MutableMapping, Optional, Tuple, Union
+ 
+ import requests
+ from cachetools import TTLCache, cached
++import keyed_values as kv
+ from cachetools.keys import hashkey
+ 
+ from airbyte_cdk.sources.declarative.auth.declarative_authenticator import DeclarativeAuthenticator
+@@ -159,7 +160,7 @@ def _session_token_cache_key(
+     return hashkey(api_url, username, password, response_key)
+ 
+ 
+-@cached(cacheSessionTokenAuthenticator, key=_session_token_cache_key)
++@kv.cached(key=_session_token_cache_key)
+ def get_new_session_token(
+     api_url: str,
+     username: str,

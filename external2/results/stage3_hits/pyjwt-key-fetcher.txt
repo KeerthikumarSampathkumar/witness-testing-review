@@ -1,0 +1,12 @@
+=== pyjwt_key_fetcher-0.8.0/pyjwt_key_fetcher/provider.py:119 [custom_key_candidate]
+
+    @aiocache.cached(ttl=300, key_builder=key_builder)
+    async def _fetch_jwk_map(self) -> Dict[str, Dict[str, Any]]:
+        """
+        Get all JWKs for an issuer as a dictionary with kid as key.
+
+        Rate limited to once per 5 minutes (300 seconds).
+
+        :return: A mapping of {kid: {<data_for_the_kid>}, ...}
+        :raise JWTHTTPFetchError: If there's a problem fetching the data.
+

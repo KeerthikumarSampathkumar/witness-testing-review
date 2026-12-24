@@ -1,0 +1,12 @@
+=== mlflow_tracing-3.19.0/mlflow/utils/provider_filter.py:33 [default_key]
+
+@cached(cache=_provider_filter_cache, lock=_provider_filter_cache_lock)
+def _parse_allowed_providers(allowed_raw: str | None) -> frozenset[str] | None:
+    return _parse_provider_list(allowed_raw) or None
+
+
+def _get_allowed_providers() -> frozenset[str] | None:
+    return _parse_allowed_providers(MLFLOW_GATEWAY_ALLOWED_PROVIDERS.get())
+
+
+

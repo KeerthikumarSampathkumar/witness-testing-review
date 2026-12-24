@@ -1,0 +1,12 @@
+=== vllm-0.35.0/vllm/model_executor/models/transformers/fuser.py:53 [custom_key_candidate]
+
+@cached(cache={}, key=key)
+def get_fusers(module: nn.Module) -> list[BaseFuser]:
+    """Every fuser that could apply to `module`'s class (cached), in `FUSERS` order."""
+    # Projection fusions need >=2 sibling linears; the RMSNorm fusion needs a
+    # leaf module (raw tensor math, no submodules). Nothing else can match, and
+    # tracing is skipped for it.
+    n_linear = sum(isinstance(c, nn.Linear) for c in module.children())
+    is_leaf = next(module.children(), None) is None
+    graph = trace(module) if n_linear >= 2 or is_leaf else None
+

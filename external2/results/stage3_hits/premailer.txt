@@ -1,0 +1,11 @@
+=== premailer-3.10.0/premailer/cache.py:44 [default_key]
+    def decorator(func):
+        @cachetools.cached(cache, lock=cache_access_lock)
+        @functools.wraps(func)
+        def inner(*args, **kwargs):
+            return func(*args, **kwargs)
+
+        return inner
+
+    return decorator
+

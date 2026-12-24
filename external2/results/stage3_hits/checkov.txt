@@ -1,0 +1,24 @@
+=== checkov-3.4.16/checkov/sast/engines/prisma_engine.py:143 [default_key]
+
+    @cached(TTLCache(maxsize=1, ttl=300))
+    def download_sast_artifacts(self, current_version: str) -> bool:
+        try:
+            machine = get_machine()
+            os_type = platform.system().lower()
+            headers = bc_integration.get_default_headers("GET")
+            headers["X-Client-Sast-Version"] = current_version
+            headers["X-Required-Sast-Version"] = "latest"  # or ant version separated with _
+
+
+=== checkov-3.4.16/checkov/common/bridgecrew/platform_integration.py:283 [default_key]
+
+    @cached(TTLCache(maxsize=1, ttl=540))
+    def get_auth_token(self) -> str:
+        if self.is_bc_token(self.bc_api_key):
+            return self.bc_api_key
+        if self.custom_auth_token:
+            return self.custom_auth_token
+        # A Prisma Cloud Access Key was specified as the Bridgecrew token.
+        if not self.prisma_api_url:
+            raise ValueError("A Prisma Cloud token was set, but no Prisma Cloud API URL was set")
+

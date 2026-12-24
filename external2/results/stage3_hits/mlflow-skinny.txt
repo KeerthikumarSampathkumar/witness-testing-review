@@ -1,0 +1,24 @@
+=== mlflow_skinny-3.19.0/mlflow/genai/utils/trace_utils.py:1115 [custom_key_candidate]
+# MB: Caching on tracking URI level to avoid unnecessary checks for each trace.
+@cached(cache={}, key=lambda **kwargs: kwargs["tracking_uri"])
+def _does_store_support_trace_linking(*, tracking_uri: str, trace: Trace, run_id: str) -> bool:
+    # Databricks backend is guaranteed to support trace linking
+    if is_databricks_uri(tracking_uri):
+        return True
+
+    try:
+        MlflowClient(tracking_uri).link_traces_to_run([trace.info.trace_id], run_id=run_id)
+        return True
+
+=== mlflow_skinny-3.19.0/mlflow/utils/provider_filter.py:33 [default_key]
+
+@cached(cache=_provider_filter_cache, lock=_provider_filter_cache_lock)
+def _parse_allowed_providers(allowed_raw: str | None) -> frozenset[str] | None:
+    return _parse_provider_list(allowed_raw) or None
+
+
+def _get_allowed_providers() -> frozenset[str] | None:
+    return _parse_allowed_providers(MLFLOW_GATEWAY_ALLOWED_PROVIDERS.get())
+
+
+

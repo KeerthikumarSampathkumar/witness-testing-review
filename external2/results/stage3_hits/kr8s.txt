@@ -1,0 +1,12 @@
+=== kr8s-0.20.15/kr8s/_api.py:675 [default_key]
+    # https://github.com/kubernetes/cli-runtime/blob/980bedf450ab21617b33d68331786942227fe93a/pkg/genericclioptions/config_flags.go#L297
+    @cached(TTLCache(1, 60 * 60 * 6))
+    async def async_api_resources(self) -> list[dict]:
+        return await self.async_api_resources_uncached()
+
+    async def async_api_resources_uncached(self) -> list[dict]:
+        """Get the Kubernetes API resources."""
+        resources = []
+        async with self.call_api(method="GET", version="", base="/api") as response:
+            core_api_list = response.json()
+

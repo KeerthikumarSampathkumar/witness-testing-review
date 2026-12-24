@@ -1,0 +1,12 @@
+=== airbyte_cdk-7.53.0/airbyte_cdk/sources/declarative/auth/token.py:162 [custom_key_candidate]
+
+@cached(cacheSessionTokenAuthenticator, key=_session_token_cache_key)
+def get_new_session_token(
+    api_url: str,
+    username: str,
+    password: str,
+    response_key: str,
+    timeout: Optional[Tuple[float, float]] = None,
+) -> str:
+    """
+

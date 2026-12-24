@@ -1,0 +1,32 @@
+[
+  {
+    "id": "DT-21",
+    "cls": "datetime",
+    "synthetic": false,
+    "caught": true,
+    "quick": true,
+    "runs": 1,
+    "false_alarm": false,
+    "witness": "[datetime] result differs from the expected value\n    A: ('UTC', '2027-02-27T12:00:00+00:00') -> '2027-03-01'\n    B: 'expected' -> '2027-02-28'   (after 1 run(s))"
+  },
+  {
+    "id": "DT-22",
+    "cls": "datetime",
+    "synthetic": false,
+    "caught": true,
+    "quick": false,
+    "runs": 6,
+    "false_alarm": false,
+    "witness": "[datetime] result differs from the expected value\n    A: ('UTC', '2026-03-08T06:59:59+00:00') -> '2026-03-08T12:30:00+00:00'\n    B: 'expected' -> '2026-03-08T13:30:00+00:00'   (after 6 run(s))"
+  },
+  {
+    "id": "DT-23",
+    "cls": "datetime",
+    "synthetic": false,
+    "caught": true,
+    "quick": true,
+    "runs": 1,
+    "false_alarm": false,
+    "witness": "[datetime] result differs from the expected value\n    A: ('UTC', '2026-10-31T20:00:00+00:00') -> '4:00 AM PST'\n    B: 'expected' -> '3:00 AM PST'   (after 1 run(s))"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "STALEGRANT-01",
+    "cls": "stale_grant",
+    "synthetic": false,
+    "caught": true,
+    "quick": true,
+    "runs": 2,
+    "false_alarm": false,
+    "witness": "[stale] access still denied although the permission was granted after the first decision\n    A: 'no permission' -> False\n    B: 'added to group after first decision' -> False   (after 2 run(s))"
+  },
+  {
+    "id": "STALEGRANT-02",
+    "cls": "stale_grant",
+    "synthetic": false,
+    "caught": true,
+    "quick": true,
+    "runs": 2,
+    "false_alarm": false,
+    "witness": "[stale] access still denied although the permission was granted after the first decision\n    A: 'no permission' -> False\n    B: 'members added after first decision' -> False   (after 2 run(s))"
+  }
+]

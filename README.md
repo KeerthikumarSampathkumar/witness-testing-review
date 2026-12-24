@@ -2,8 +2,10 @@
 
 I am an independent researcher. I published a report on a small testing method and an evidence kit:
 
-- Report: https://doi.org/10.5281/zenodo.25519571
-- Evidence kit: https://doi.org/10.5281/zenodo.25518215
+- Report (all versions, resolves to the latest, version 2): https://doi.org/10.5281/zenodo.25519571
+- Evidence kit (all versions, resolves to the latest, version 22): https://doi.org/10.5281/zenodo.25518214
+
+The 10 cases to review come from the 59 cases in the first study, which are identical in kit versions 21 and 22. The Round 5 extension in version 2 (`round5/`, 5 further cases) is not part of this review. The random draw in `SAMPLING.md` used the text of the DOI 10.5281/zenodo.25519571 as its seed and was not changed.
 
 The method ran on 59 real, already-fixed bugs. **I and an AI assistant (Claude, Anthropic) selected, rewrote and checked every one of those cases. No independent person has checked them.** That is the main weakness of the report, and it is the thing I am asking you to fix.
 

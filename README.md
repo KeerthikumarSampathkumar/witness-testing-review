@@ -7,6 +7,8 @@ I am an independent researcher. I published a report on a small testing method a
 
 The 10 cases to review come from the 59 cases in the first study, which are identical in kit versions 21 and 22. The Round 5 extension in version 2 (`round5/`, 5 further cases) is not part of this review. The random draw in `SAMPLING.md` used the text of the DOI 10.5281/zenodo.25519571 as its seed and was not changed.
 
+Other material in this repository, not part of the review: `round5/` (the Round 5 extension) and `external2/` (a second external test of Keyed Values on the 5,000 most-downloaded PyPI packages; plan and scripts committed before the run; archived at https://doi.org/10.5281/zenodo.25599016).
+
 The method ran on 59 real, already-fixed bugs. **I and an AI assistant (Claude, Anthropic) selected, rewrote and checked every one of those cases. No independent person has checked them.** That is the main weakness of the report, and it is the thing I am asking you to fix.
 
 ## What I am asking

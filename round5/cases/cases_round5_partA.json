@@ -1,0 +1,59 @@
+{
+ "bar": {
+  "min_catch_rate": 0.8,
+  "max_false_alarm_rate": 0.1,
+  "quick_runs": 3
+ },
+ "cases": [
+  {
+   "id": "DT-21",
+   "cls": "datetime",
+   "project": "isaacbarcroft/family-tree",
+   "language": "TypeScript",
+   "commit": "216303c (PR #82 single commit); merge 0631d2dd08af60d2467959c4bb2ffd45b57701b6",
+   "date": "2026-11-04",
+   "title": "Fix Feb 29 birthdays and anniversaries shifting to Mar 1 in non-leap years",
+   "source": "https://github.com/isaacbarcroft/family-tree/pull/82",
+   "module": "cases/real_DT-21.py",
+   "buggy": "buggy",
+   "fixed": "fixed",
+   "oracle_note": "PR text by the fix author, with an AI agent; personal project; weak oracle.",
+   "reexpressed_by": "Claude",
+   "notes": "round 5 part A, query 6, leap day"
+  },
+  {
+   "id": "DT-22",
+   "cls": "datetime",
+   "project": "kirodotdev/KiroCrew",
+   "language": "Python",
+   "commit": "83ec53299bec0cd1d3cec3b3a22756401ac63a59",
+   "date": "2026-11-07",
+   "title": "Keep a job's next run at its wall time across a DST change (PR #32403)",
+   "source": "https://github.com/kirodotdev/KiroCrew/pull/32403",
+   "module": "cases/real_DT-22.py",
+   "buggy": "buggy",
+   "fixed": "fixed",
+   "oracle_note": "PR text by the fix author; the double shift is modelled, not croniter itself.",
+   "reexpressed_by": "Claude",
+   "notes": "round 5 part A, query 7, cron next run across DST"
+  },
+  {
+   "id": "DT-23",
+   "cls": "datetime",
+   "project": "kirodotdev/KiroCrew",
+   "language": "Python",
+   "commit": "3faf71c133c71f04f282a8742752f980971053ce",
+   "date": "2026-10-27",
+   "title": "Keep a cron schedule's wall time across a DST change, label (PR #24718)",
+   "source": "https://github.com/kirodotdev/KiroCrew/pull/24718",
+   "module": "cases/real_DT-23.py",
+   "buggy": "buggy",
+   "fixed": "fixed",
+   "oracle_note": "PR text by the fix author; same project and behaviour as DT-22, a different code path.",
+   "reexpressed_by": "Claude",
+   "notes": "round 5 part A, query 7, cron next run across DST"
+  }
+ ],
+ "partial": false,
+ "rounds": "round 5 part A (plan ROUND5_PLAN.md, 2026-12-24)"
+}

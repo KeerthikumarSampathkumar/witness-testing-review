@@ -1,0 +1,43 @@
+{
+ "bar": {
+  "min_catch_rate": 0.8,
+  "max_false_alarm_rate": 0.1,
+  "quick_runs": 3
+ },
+ "cases": [
+  {
+   "id": "STALEGRANT-01",
+   "cls": "stale_grant",
+   "project": "anonymousobject/shuushuu-api",
+   "language": "Python",
+   "commit": "22ad3eeddde7df779d8f4029b77f41de236c3998",
+   "date": "2026-11-06",
+   "title": "Group membership changes take effect immediately (PR #441), add direction",
+   "source": "https://github.com/anonymousobject/shuushuu-api/pull/441",
+   "module": "cases/real_STALEGRANT-01.py",
+   "buggy": "buggy",
+   "fixed": "fixed",
+   "oracle_note": "PR text by the fix author; no separate issue.",
+   "reexpressed_by": "Claude",
+   "notes": "round 5 part B, query 3"
+  },
+  {
+   "id": "STALEGRANT-02",
+   "cls": "stale_grant",
+   "project": "artifact-keeper/artifact-keeper",
+   "language": "Rust",
+   "commit": "77b3a69769aeec2053a7a19b002ba7584b9befbf",
+   "date": "2026-11-18",
+   "title": "Flush the permission cache on membership changes (PR #5968, issue #5607), add direction",
+   "source": "https://github.com/artifact-keeper/artifact-keeper/pull/5968",
+   "module": "cases/real_STALEGRANT-02.py",
+   "buggy": "buggy",
+   "fixed": "fixed",
+   "oracle_note": "PR text by the fix author; issue text not read.",
+   "reexpressed_by": "Claude",
+   "notes": "round 5 part B, query 3; same shape as STALEGRANT-01"
+  }
+ ],
+ "partial": false,
+ "rounds": "round 5 part B; fewer than 3 cases, so no rate is claimed (ROUND5_PLAN.md)"
+}

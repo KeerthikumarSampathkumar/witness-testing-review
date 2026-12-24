@@ -1,0 +1,69 @@
+part,query,result_in_order,url,reason
+A,6,1,github.com/django/django/pull/22404,fix commit dated 2026-12-11 (outside the 2026-11-30 window)
+A,6,2,github.com/cchangelabs/ilcdlib/pull/83,not expressible: the input is a stored publication date and a validity year (fix ce195dc 2026-10-14)
+A,6,3,github.com/telegramdesktop/tdesktop/pull/31856,merged 2026-12-21 (outside the window)
+A,6,4,github.com/moment/luxon/pull/1877,not merged
+A,6,5,github.com/isaacbarcroft/family-tree/pull/82,QUALIFIES (DT-21)
+A,6,6,github.com/dan-lee/timescape/pull/67,not expressible: user-typed year and day fields in a date input (fix bd7d98a 2026-11-17)
+A,6,7,github.com/handsontable/hyperformula/pull/1781,not merged (open)
+A,6,8,github.com/DrewBrunning/mycorrhizal-crm/pull/3663,fix commit dated 2026-12-11 (outside the window)
+A,6,9,github.com/galette/galette/pull/1105,test-only change
+A,6,10,github.com/mvt-project/mvt/pull/970,not expressible: year-less timestamp parsed with the dump year (stored value) and merge commit not located in cloned history
+A,7,1,github.com/agent0ai/agent-zero/issues/1983,issue only; no fix commit identified in cloned history
+A,7,2,github.com/kirodotdev/KiroCrew/pull/32403,QUALIFIES (DT-22)
+A,7,3,github.com/abcwyc/pi-agent-desktop/pull/284,merge dated 2026-12-08 (outside the window)
+A,7,4,github.com/NousResearch/hermes-agent/pull/137231,merged fix commit not located in cloned history (cannot be verified with git)
+A,7,5,github.com/ElcanoTek/fleet/pull/1624,about 150 non-test source lines changed (fix 595a7020 2026-09-23); rule 5
+A,7,6,github.com/dkedar7/langstage-hermes/issues/200,issue only; fix PR #201 not located in cloned history
+A,7,7,github.com/tinyhumansai/tinyflows/pull/174,merged fix commit not located in cloned history
+A,7,8,github.com/kirodotdev/KiroCrew/pull/24718,QUALIFIES (DT-23); second case from this project and second for the cause (cap reached)
+B,1,1,github.com/OHDSI/Data2Evidence/issues/2410,issue only; no fix commit
+B,1,2,github.com/akintanrapheal/sgv2/pull/348,by design: the fix shortens the refresh interval to 30 s; the delay remains
+B,1,3,github.com/Ozodpro44/school_crm/pull/10,repository not cloneable anonymously; fix commit cannot be verified
+B,1,4,github.com/jahidhasan223842-oss/goince/pull/153,PR head dated 2026-12-08 (outside the window); 556 changed lines
+B,1,5,github.com/dylfrancis/aurral-pocket/pull/515,about 115 non-test source lines changed (fix af1e9c5 2026-11-30); rule 5
+B,1,6,github.com/maik-hasler/afunto/pull/2505,2154 changed lines; bundles another fix (fix 3a71f7d 2026-10-16)
+B,1,7,github.com/Cacti/cacti/pull/8707,revocation direction (access kept after removal); not a denial after a grant
+B,1,8,github.com/atrum0x/agrum_be/pull/16,bundles an unrelated feature (refresh tokens per login); rule 5; not read in git
+B,1,9,github.com/desktop/desktop/issues/3870,unrelated (git file mode)
+B,1,10,github.com/kumateck/oryx-live-desktop/pull/148,by design: fix polls permissions every five minutes; not read in git
+B,2,1,github.com/sinemacula/laravel-authorization/issues/48,issue only; mostly revocation
+B,2,2,github.com/elizaOS/eliza/pull/36067,demotion (a stale allow), not a denial after a grant
+B,2,3,github.com/StarRocks/starrocks/pull/73717,merged fix commit not located in cloned history (a cherry-pick of PR 68939)
+B,2,4,github.com/elizaOS/eliza/pull/36038,demotion (a stale allow), not a denial after a grant
+B,2,5,github.com/kompo/auth/pull/14,PR head dated 2026-12-16 (outside the window)
+B,2,6,github.com/jumpserver/jumpserver/pull/18428,merged fix commit not located in cloned history
+B,2,7,github.com/openctemio/openctem/pull/977,revocation direction
+B,2,8,github.com/EngageMedia-video/cinematacms/pull/1227,PR head dated 2026-12-01 (outside the window)
+B,2,9,github.com/endatix/endatix-hub/pull/1367,revocation direction (lost actions stay visible); not read in git
+B,2,10,github.com/Open-Source-Legal/OpenContracts/pull/2353,transaction rollback and in-flight lookups; not a denial after a grant; not read in git
+B,3,1,github.com/anonymousobject/shuushuu-api/pull/441,QUALIFIES (STALEGRANT-01)
+B,3,2,github.com/goauthentik/authentik/pull/26869,not merged
+B,3,3,github.com/odoo/odoo/pull/301182,revocation direction (group removed)
+B,3,4,github.com/dotCMS/core/issues/38612,issue only
+B,3,5,github.com/odoo/odoo/pull/300617,revocation direction (same change as 301182)
+B,3,6,github.com/orgs/community/discussions/81894,unrelated
+B,3,7,github.com/superplanehq/superplane/issues/9126,issue only; revocation
+B,3,8,github.com/marmos91/dittofs/pull/2585,not merged (open)
+B,3,9,github.com/mulgadc/predastore/pull/175,text states cache invalidation on user/policy/group change, not a denial after a grant (criterion 3); fix 4fabc42 2026-10-01
+B,3,10,github.com/artifact-keeper/artifact-keeper/pull/5968,QUALIFIES (STALEGRANT-02)
+B,4,1,github.com/codereview-benchmark/grafana__PR103633,a review-benchmark copy of a PR that introduced the bug; no fix commit
+B,4,2,github.com/vorflux-eng/regression-eval-repo-2/pull/207,a review-benchmark copy of a PR that introduced the bug; no fix commit
+B,4,3,github.com/atomantic/PortOS/issues/4365,issue only; no fix commit located
+B,4,4,github.com/dimagi-rad/scout/pull/648,revocation direction
+B,4,5,github.com/keyorixhq/keyorix/pull/2423,about 280 non-test source lines changed (fix 22b18ed31 2026-10-03); rule 5
+B,4,6,github.com/acetz/grafana benchmark copy,a review-benchmark copy of a PR that introduced the bug; no fix commit
+B,4,7,github.com/cidoka-test/grafana-codex/pull/132,a review-benchmark copy of a PR that introduced the bug; no fix commit
+B,4,8,github.com/pranaywarke/grafana/pull/1,a review-benchmark copy of a PR that introduced the bug; no fix commit
+B,4,9,github.com/timfpark/fabrica/pull/1012,fix commit dated 2026-12-17 (outside the window)
+B,4,10,gist.github.com/diegopacheco,unrelated
+B,5,1,github.com/spinnaker/spinnaker/pull/8224,bundles two fixes; not stated as a denial after a grant
+B,5,2,github.com/PEI-aLinha/alinha/pull/272,PR head dated 2026-12-02 (outside the window)
+B,5,3,github.com/oghenenoghie/plutus-hr-system/pull/44,text states a stale role claim for role changes and deactivation, not a denial after a grant (criterion 3); the fix is bounded by the token lifetime (fix 9710549 2026-09-19)
+B,5,4,github.com/RodnaPamet/inflect-compliance/issues/5246,issue only
+B,5,5,github.com/lukacf/meerkat/pull/3718,unrelated (refused refresh token)
+B,5,6,github.com/spinnaker/spinnaker/issues/8219,issue only
+B,5,7,github.com/flotilla-org/flotilla/issues/1985,issue only
+B,5,8,github.com/getcihub/cihub/pull/178,not a stale grant (a 403 read as no membership)
+B,5,9,github.com/second-brain-tools/second-brain-core/issues/4,issue only
+B,5,10,github.com/lemma-work/lemma-platform/pull/1236,unrelated (plugin install with a stale sign-in)

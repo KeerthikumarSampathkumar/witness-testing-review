@@ -17,13 +17,17 @@ Review 10 randomly chosen cases (the draw is explained in `SAMPLING.md`). For ea
 
 ## What you need
 
-Basic ability to read Python and one of JavaScript, TypeScript, PHP, Go or Java. About 15 minutes per case. You can do fewer than 10; just say how many.
+Basic ability to read Python and one of JavaScript, TypeScript, PHP, Go or Java. About 15 minutes per case. You can do fewer than 10; just say how many. **Short on time? Even 3 cases (about 45 minutes) is useful, and so is 1. Say which ones you did.**
 
 ## How
 
 1. Read `HOW_TO_REVIEW.md`.
 2. Go through `REVIEW_PACK.md`.
 3. Return `ANSWER_SHEET.md` by opening an issue on this repository.
+
+## Status
+
+No independent reviewer has answered yet (updated 25 December 2026). This line will be changed when someone does.
 
 ## What you get
 
